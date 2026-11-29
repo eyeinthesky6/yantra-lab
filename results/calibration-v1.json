@@ -1,0 +1,126 @@
+{
+  "protocol": "calibration-v1",
+  "status": "passed",
+  "execution": "local CPython standard library, manually run; no cloud",
+  "bhauma": {
+    "vertices": 20,
+    "edges": 40,
+    "components": 1,
+    "bounded_faces_euler": 21,
+    "positive_face_walks": 21,
+    "face_corner_counts": {
+      "3": 21
+    }
+  },
+  "sarvatobhadra_grid": {
+    "vertices": 41,
+    "edges": 104,
+    "components": 1,
+    "bounded_faces_euler": 64,
+    "positive_face_walks": 64,
+    "face_corner_counts": {
+      "3": 64
+    }
+  },
+  "triangle_control": {
+    "vertices": 3,
+    "edges": 3,
+    "components": 1,
+    "bounded_faces_euler": 1,
+    "positive_face_walks": 1,
+    "face_corner_counts": {
+      "3": 1
+    }
+  },
+  "bhauma_omitted_segment_control": {
+    "vertices": 20,
+    "edges": 38,
+    "components": 1,
+    "bounded_faces_euler": 19,
+    "positive_face_walks": 19,
+    "face_corner_counts": {
+      "3": 17,
+      "4": 2
+    }
+  },
+  "cube_meshes": [
+    {
+      "n": 1,
+      "panels": 6,
+      "vertices": 8,
+      "edges": 12,
+      "euler": 2,
+      "degree_counts": {
+        "3": 8
+      },
+      "closed_two_faces_per_edge": true,
+      "total_deficit": 8
+    },
+    {
+      "n": 2,
+      "panels": 24,
+      "vertices": 26,
+      "edges": 48,
+      "euler": 2,
+      "degree_counts": {
+        "3": 8,
+        "4": 18
+      },
+      "closed_two_faces_per_edge": true,
+      "total_deficit": 8
+    },
+    {
+      "n": 3,
+      "panels": 54,
+      "vertices": 56,
+      "edges": 108,
+      "euler": 2,
+      "degree_counts": {
+        "3": 8,
+        "4": 48
+      },
+      "closed_two_faces_per_edge": true,
+      "total_deficit": 8
+    },
+    {
+      "n": 4,
+      "panels": 96,
+      "vertices": 98,
+      "edges": 192,
+      "euler": 2,
+      "degree_counts": {
+        "3": 8,
+        "4": 90
+      },
+      "closed_two_faces_per_edge": true,
+      "total_deficit": 8
+    },
+    {
+      "n": 5,
+      "panels": 150,
+      "vertices": 152,
+      "edges": 300,
+      "euler": 2,
+      "degree_counts": {
+        "3": 8,
+        "4": 144
+      },
+      "closed_two_faces_per_edge": true,
+      "total_deficit": 8
+    },
+    {
+      "n": 8,
+      "panels": 384,
+      "vertices": 386,
+      "edges": 768,
+      "euler": 2,
+      "degree_counts": {
+        "3": 8,
+        "4": 378
+      },
+      "closed_two_faces_per_edge": true,
+      "total_deficit": 8
+    }
+  ],
+  "limitations": "Calibration only, not independently replicated or statistical discovery; no source specialist review; not preregistered before execution."
+}

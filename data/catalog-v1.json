@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "review_status": "provisional; no independent Sanskrit specialist review",
+  "records": [
+    {
+      "id": "graha-mnt-13",
+      "name": "Graha",
+      "source": "Mahānirvāṇa Tantra 13.73–80",
+      "url": "https://enjoylearningsanskrit.com/scriptures/maha-nirvana-tantra/chapter-13/",
+      "crosscheck": "https://www.hinduwebsite.com/sacredscripts/tantra/maha13.asp",
+      "level": "digital_sanskrit",
+      "status": "constraint_only",
+      "prescribed": {
+        "triangles": 3,
+        "inner_circle": 1,
+        "petals": [
+          8
+        ],
+        "gateways": 4,
+        "external_circles": 2,
+        "external_directions": [
+          "E–NE",
+          "SW–W"
+        ],
+        "graha_angles": 9
+      },
+      "unknown": [
+        "relative triangle placement and dimensions",
+        "petal curves",
+        "gate dimensions"
+      ],
+      "notes": "Preserve directional annotations and colours separately. Do not replace with a regular nine-point star."
+    },
+    {
+      "id": "homa-mnt-6",
+      "name": "Homa altar yantra",
+      "source": "Mahānirvāṇa Tantra 6.124",
+      "url": "https://tantrayogavidya.com/resources/mahanirvana-tantra/chapter/6/verse/124",
+      "level": "digital_sanskrit_with_commentary",
+      "status": "constraint_only",
+      "prescribed": {
+        "inner_triangle": 1,
+        "six_cornered_figure": 1,
+        "circles": 1,
+        "petals": [
+          8
+        ],
+        "bhupura": 1,
+        "gateways_commentary": 4
+      },
+      "unknown": [
+        "hexagon vs hexagram interpretation",
+        "scale",
+        "orientation",
+        "petal curve"
+      ],
+      "notes": "The text specifies six corners; keep variants open."
+    },
+    {
+      "id": "mnt-5-172",
+      "name": "Mahānirvāṇa Tantra ch. 5 construction",
+      "source": "Mahānirvāṇa Tantra 5.172–173",
+      "url": "https://enjoylearningsanskrit.com/scriptures/maha-nirvana-tantra/chapter-5/",
+      "crosscheck": "https://hinduwebsite.com/sacredscripts/tantra/maha05.asp",
+      "level": "digital_sanskrit",
+      "status": "constraint_only",
+      "prescribed": {
+        "triangles": 1,
+        "circles": 2,
+        "filaments": 16,
+        "filament_pairing": true,
+        "petals": [
+          8
+        ],
+        "gateways": 4
+      },
+      "unknown": [
+        "radii",
+        "filament geometry",
+        "triangle orientation",
+        "gate dimensions"
+      ]
+    },
+    {
+      "id": "chandra-pc",
+      "name": "Chandra",
+      "source": "Purāścaryārṇava p. 1158 via R. C. Gupta (2007), p. 167, fig. 1 on p. 166",
+      "url": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol42_2_4_RCGupta.pdf",
+      "level": "secondary_quotation",
+      "status": "constraint_only",
+      "prescribed": {
+        "petals": [
+          8,
+          8
+        ]
+      },
+      "unknown": [
+        "relative rotation and petal geometry",
+        "enclosure variant"
+      ],
+      "notes": "Source quotation and drawing in secondary article; original edition not inspected. Similarity to Sun variant noted by Gupta; retain as possible shared construction, not independent astronomy evidence."
+    },
+    {
+      "id": "bhauma-meru",
+      "name": "Bhauma",
+      "source": "Merutantra via Purāścaryārṇava p. 1158; Gupta 2007 pp. 191–192 fig. 25",
+      "url": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol42_2_4_RCGupta.pdf",
+      "level": "secondary_recipe_and_figure",
+      "status": "reconstructed_core",
+      "prescribed": {
+        "outer_triangle": "equilateral",
+        "horizontal_levels": 5,
+        "triangular_cells": 21
+      },
+      "geometry": "experiments/calibrate.py::bhauma",
+      "unknown": [
+        "enclosure and inscriptions",
+        "original Sanskrit edition review"
+      ],
+      "notes": "Internal joins modeled from recipe and visual crosscheck; U,V at 1/5 and 4/5 of the base using the reported intersection constraint. Not a complete ritual artifact."
+    },
+    {
+      "id": "sarvatobhadra-gk",
+      "name": "Sarvatobhadra arika-yantra (grid)",
+      "source": "Gaṇitakaumudī (1356) via Gupta 2007 p. 175 fig. 9",
+      "url": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol42_2_4_RCGupta.pdf",
+      "level": "secondary_recipe_and_figure",
+      "status": "reconstructed_grid_only",
+      "prescribed": {
+        "square_grid": [
+          4,
+          4
+        ],
+        "diagonals_per_cell": 2,
+        "triangular_cells": 64,
+        "number_set": [
+          1,
+          64
+        ]
+      },
+      "geometry": "experiments/calibrate.py::sarvatobhadra",
+      "unknown": [
+        "actual assignment of numbers",
+        "magic constraints and original edition"
+      ],
+      "notes": "Grid only; no claim to have reconstructed numeric arrangement. Distinct from 18×18 Sarvatobhadra variant in Gupta pp. 192–193."
+    },
+    {
+      "id": "sri-kaivalya-lead",
+      "name": "Śrīcakra, Kaivalyāśrama recipe",
+      "source": "Saubhāgyavardhanī commentary on Saundarya Lahari; modern reproduction of published translation",
+      "url": "https://www.symb-ol.org/app/download/16853151/Shri%2BChakra-09-23.pdf",
+      "level": "secondary_transcription",
+      "status": "source_lead_only",
+      "unknown": [
+        "original edition",
+        "erasure fractions versus diameter",
+        "variant readings",
+        "triangle concurrency"
+      ],
+      "notes": "Not eligible for scoring; retrieve original commentary and keep alternative constructions rather than tune to a canonical image."
+    }
+  ]
+}
