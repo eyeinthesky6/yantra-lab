@@ -1,0 +1,82 @@
+{
+  "status": "proposed_not_tested",
+  "items": [
+    {
+      "id": "H01",
+      "family": "construction geometry",
+      "priority": "P0",
+      "status": "proposed",
+      "protocol": null
+    },
+    {
+      "id": "H02",
+      "family": "number and combinatorics",
+      "priority": "P0",
+      "status": "proposed",
+      "protocol": null
+    },
+    {
+      "id": "H03",
+      "family": "orbital dynamics",
+      "priority": "P1",
+      "status": "proposed",
+      "protocol": null
+    },
+    {
+      "id": "H04",
+      "family": "portal topology",
+      "priority": "P1",
+      "status": "proposed",
+      "protocol": null
+    },
+    {
+      "id": "H05",
+      "family": "generative rules",
+      "priority": "P1",
+      "status": "proposed",
+      "protocol": null
+    },
+    {
+      "id": "H06",
+      "family": "axial rotation and precession",
+      "priority": "P2",
+      "status": "proposed",
+      "protocol": null
+    },
+    {
+      "id": "H07",
+      "family": "waves and fields",
+      "priority": "P2",
+      "status": "proposed",
+      "protocol": null
+    },
+    {
+      "id": "H08",
+      "family": "chemistry and materials",
+      "priority": "P2",
+      "status": "proposed",
+      "protocol": null
+    },
+    {
+      "id": "H09",
+      "family": "quantum models",
+      "priority": "P3",
+      "status": "proposed",
+      "protocol": null
+    },
+    {
+      "id": "H10",
+      "family": "engineering utility",
+      "priority": "P2",
+      "status": "proposed",
+      "protocol": null
+    },
+    {
+      "id": "H11",
+      "family": "textual and cognitive context",
+      "priority": "P2",
+      "status": "proposed",
+      "protocol": null
+    }
+  ]
+}

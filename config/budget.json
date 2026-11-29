@@ -1,0 +1,34 @@
+{
+  "status": "proposal_not_enforced",
+  "execution_enabled": false,
+  "paid_budget_usd": 0,
+  "llm_api_calls": 0,
+  "concurrent_runs": 1,
+  "automatic_retries": 0,
+  "automatic_provider_fallback": false,
+  "local": {
+    "cpu_cores": 2,
+    "memory_mib": 4096,
+    "wall_seconds": 900
+  },
+  "kaggle": {
+    "requires_approval": true,
+    "cpu_cores": 4,
+    "memory_mib": 8192,
+    "wall_seconds": 7200,
+    "batches_per_day": 2,
+    "retained_output_mib": 100,
+    "gpu": false
+  },
+  "github_actions": {
+    "enabled": false,
+    "ci_only": true,
+    "max_jobs": 1,
+    "timeout_minutes": 5,
+    "scheduled": false,
+    "upload_artifacts": false,
+    "larger_runners": false
+  },
+  "subscription_daily_fraction_cap": 0.1,
+  "quantum_hardware": false
+}

@@ -1,0 +1,2 @@
+# Data
+No dataset has been imported. Store source metadata and rights-cleared original transcriptions or geometry reconstructions only. Each source version must have a stable ID, reference, verse/page/folio, rights status, uncertain readings and review status (see docs/SOURCES.md). Never silently replace originals with modern vector drawings. Keep raw and normalized geometry separate and record transformation provenance.
